@@ -1,6 +1,15 @@
 
-# Use cases identified for CybOX include:
+# Use cases identified for CybOX include (but are not limited to):
 
+* Enable characterization of “atomic” cyber data
+    * Support malicious cyber activity detection based on atomic cyber data
+* Enable characterization of sensor output
+    * Support event data analysis from diverse set of sensors
+    * Support malicious cyber activity detection based on sensor output
+* Enable characterization of system state data
+    * Support characterization of malware behavior
+    * Support capture of digital forensics analysis results
+    * Support malicious cyber activity detection based on system state data
 
 *****************
 
