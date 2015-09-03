@@ -35,3 +35,7 @@
 **Dependencies:**
 
 1. Dependency description (replace with your content)
+
+**Applicable Domains:**
+
+1. Applicable domain (replace with your content)
