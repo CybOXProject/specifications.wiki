@@ -13,4 +13,7 @@
 #### Dependencies
 
 #### Applicable Domains
-
+* Indicator sharing
+* Incident response
+* Malware analysis
+* Digital forensics
