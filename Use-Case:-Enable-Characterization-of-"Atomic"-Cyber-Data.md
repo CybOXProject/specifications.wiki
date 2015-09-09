@@ -1,19 +1,16 @@
-Abstraction Level: High
+#### Abstraction Level: High
 
-Related Use Cases: Related use case (replace with your content)
+#### Related Use Cases
 
-Description: Use case objective and flow description (replace with your content)
+#### Description
 
-Stakeholders/Goals:
+"Atomic" cyber data refers to entities that can be used in a standalone capacity, may (but do not have to be) be associated with a system (or systems), and have a basic structure that cannot be broken down further. Examples include IP addresses, domain names, port numbers, and the like. Enabling the characterization of such basic data permits the capture and exchange of instances of this data, along with the characterization of more complex cyber data which may have atomic components, such as a network interface on a system that has an assigned IP address, for example. 
 
-Stakeholder: Stakeholder description (replace with your content)
-Goal: Goal description (replace with your content)
-Preconditions:
+#### Stakeholders/Goals
 
-Precondition description (replace with your content)
-Dependencies:
+#### Preconditions
 
-Dependency description (replace with your content)
-Applicable Domains:
+#### Dependencies
 
-Applicable domain (replace with your content)
+#### Applicable Domains
+
