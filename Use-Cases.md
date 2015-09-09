@@ -2,7 +2,7 @@
 
 * [Enable characterization of “atomic” cyber data](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Enable-Characterization-of-%22Atomic%22-Cyber-Data)
     * Support malicious cyber activity detection based on atomic cyber data
-* Enable characterization of sensor output
+* [Enable characterization of sensor output](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Enable-Characterization-of-Sensor-Output)
     * Support event data analysis from diverse set of sensors
     * Support malicious cyber activity detection based on sensor output
 * Enable characterization of system state data
