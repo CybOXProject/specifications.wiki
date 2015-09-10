@@ -1,6 +1,7 @@
 #### Abstraction Level: High
 
 #### Related Use Cases
+* [Support event data analysis from diverse set of sensors](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Support-event-data-analysis-from-a-diverse-set-of-sensors)
 
 #### Description
 
