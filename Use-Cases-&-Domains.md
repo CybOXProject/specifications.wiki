@@ -12,7 +12,9 @@
 
 *****************
 
+### Applicable domains identified for CybOX include (but are not limited to):
 
+****
 
 ## To propose a new use case please:
 
