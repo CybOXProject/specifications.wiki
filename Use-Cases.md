@@ -36,13 +36,9 @@
 * Stakeholder: Stakeholder description (replace with your content)
  * Goal: Goal description (replace with your content)
 
-**Preconditions:**
+**Requirements:**
 
-1. Precondition description (replace with your content)
-
-**Dependencies:**
-
-1. Dependency description (replace with your content)
+1. Requirement description (replace with your content)
 
 **Applicable Domains:**
 
