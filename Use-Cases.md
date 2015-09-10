@@ -5,7 +5,7 @@
 * [Enable characterization of sensor output](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Enable-Characterization-of-Sensor-Output)
     * Support event data analysis from diverse set of sensors
     * Support malicious cyber activity detection based on sensor output
-* [Enable characterization of system state data]()
+* [Enable characterization of system state data](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Enable-Characterization-of-System-State-Data)
     * Support characterization of malware behavior
     * Support capture of digital forensics analysis results
     * Support malicious cyber activity detection based on system state data
