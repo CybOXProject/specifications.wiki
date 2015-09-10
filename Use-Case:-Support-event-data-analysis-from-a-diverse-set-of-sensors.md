@@ -1,6 +1,7 @@
 #### Abstraction Level: Medium
 
 #### Related Use Cases
+* [Enable characterization of sensor output](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Enable-Characterization-of-Sensor-Output)
 
 #### Description
 
