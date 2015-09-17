@@ -7,7 +7,10 @@
     * Support malicious cyber activity detection based on sensor output
 * [Enable characterization of system state data](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Enable-Characterization-of-System-State-Data)
     * Support characterization of malware behavior
+        * Support characterization of static malware artifacts
     * Support capture of digital forensics analysis results
+        * Support capture of network forensics analysis results
+        * Support capture of file system analysis results
     * Support malicious cyber activity detection based on system state data
 
 *****************
