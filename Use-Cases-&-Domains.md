@@ -4,8 +4,8 @@
     * [Support malicious cyber activity detection based on atomic cyber data](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Support-malicious-cyber-activity-detection-based-on-atomic-cyber-data)
 * [Enable characterization of sensor output](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Enable-Characterization-of-Sensor-Output)
     * [Support event data analysis from diverse set of sensors](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Support-event-data-analysis-from-a-diverse-set-of-sensors)
-        * Support event data analysis from network sensors
-        * Support event data analysis from endpoint sensors
+        * Support event data analysis from network-based sensors
+        * Support event data analysis from endpoint-based sensors
     * Support malicious cyber activity detection based on sensor output
 * [Enable characterization of system state data](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Enable-Characterization-of-System-State-Data)
     * Support characterization of endpoint state
