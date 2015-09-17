@@ -22,6 +22,7 @@
 * Malware analysis
 * Digital forensics
    * Network forensics
+   * File system forensics
 
 ****
 
