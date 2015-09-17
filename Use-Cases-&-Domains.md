@@ -13,7 +13,10 @@
         * Support characterization of mobile device endpoint state
     * Support characterization of operating system-specific state
     * Support characterization of malware behavior
-        * Support characterization of static malware artifacts
+        * Support characterization of malware artifacts
+            * Support characterization of file-system based malware artifacts
+            * Support characterization of memory-based malware artifacts
+            * Support characterization of network-based malware artifacts
     * Support capture of digital forensics analysis results
         * Support capture of network forensics analysis results
             * Support capture of network metadata
