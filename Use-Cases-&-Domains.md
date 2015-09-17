@@ -12,7 +12,8 @@
     * Support characterization of endpoint state
         * Support characterization of PC endpoint state
         * Support characterization of mobile device endpoint state
-    * Support characterization of operating system-specific state
+    * Support characterization of operating system state
+        * Support characterization of operating system-specific artifacts
     * Support characterization of malware analysis results
         * Support characterization of malware artifacts
             * Support characterization of file-system based malware artifacts
