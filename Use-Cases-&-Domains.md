@@ -9,6 +9,7 @@
     * Support characterization of endpoint state
         * Support characterization of PC endpoint state
         * Support characterization of mobile device endpoint state
+    * Support characterization of operating system-specific state
     * Support characterization of malware behavior
         * Support characterization of static malware artifacts
     * Support capture of digital forensics analysis results
