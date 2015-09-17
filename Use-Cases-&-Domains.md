@@ -29,6 +29,7 @@
 * Digital forensics
    * Network forensics
    * File system forensics
+   * Memory forensics
 
 ****
 
