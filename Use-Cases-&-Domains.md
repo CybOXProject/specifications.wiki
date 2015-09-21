@@ -11,11 +11,14 @@
 * [Support capture of system state data](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Support-Capture-of-System-State-Data)
     * Support capture of device/endpoint state
         * Enable characterization of PC state
+            * Enable characterization of BIOS state
         * Enable characterization of mobile device state
         * Support capture of operating system state
             * Enable characterization of operating system-specific artifacts
                  * Enable characterization of operating system-specific executable binary formats
                  * Enable characterization of operating system-specific kernel artifacts
+    * Support capture of device/endpoint metadata
+        * Enable characterization of general device metadata
     * Support malicious cyber activity detection based on system state data
 * Support capture of cyber analysis results
     * Support capture of malware analysis results
