@@ -1,1 +1,1 @@
-* [Use Cases](https://github.com/CybOXProject/specifications/wiki/Use-Cases) : A set of defined use case for the CybOX language.
+* [Use Cases and Domains](https://github.com/CybOXProject/specifications/wiki/Use-Cases-&-Domains) : A set of defined use cases and applicable domains for the CybOX language.
