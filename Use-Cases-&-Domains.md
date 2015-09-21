@@ -8,7 +8,7 @@
         * Support event data analysis from network-based sensors
         * Support event data analysis from endpoint-based sensors
     * Support malicious cyber activity detection based on sensor output
-* [Support characterization of system state data](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Support-Characterization-of-System-State-Data)
+* [Support capture of system state data](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Support-Capture-of-System-State-Data)
     * Support capture of device/endpoint state
         * Enable characterization of PC state
         * Enable characterization of mobile device state
