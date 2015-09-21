@@ -18,7 +18,7 @@
                  * Enable characterization of operating system-specific executable binary formats
                  * Enable characterization of operating system-specific kernel artifacts
     * Support malicious cyber activity detection based on system state data
-* Support capture of cyber-related analysis results
+* Support capture of cyber analysis results
     * Support capture of malware analysis results
         * Enable characterization of malware artifacts
             * Enable characterization of file-system based malware artifacts
