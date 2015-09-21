@@ -24,6 +24,8 @@
             * Support capture of network metadata
         * Support capture of file system analysis results
             * Support capture of file metadata
+                * Support capture of image file metadata
+            * Support capture of file-system specific metadata
         * Support capture of memory forensics analysis results
     * Support malicious cyber activity detection based on system state data
 
