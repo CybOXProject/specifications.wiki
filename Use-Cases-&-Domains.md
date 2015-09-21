@@ -3,7 +3,7 @@
 * [Enable characterization of “atomic” cyber data](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Enable-Characterization-of-%22Atomic%22-Cyber-Data)
     * Support characterization of atomic network-related artifacts
     * [Support malicious cyber activity detection based on atomic cyber data](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Support-malicious-cyber-activity-detection-based-on-atomic-cyber-data)
-* [Enable characterization of sensor output](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Enable-Characterization-of-Sensor-Output)
+* [Enable Cross-sensor Correlation and Integration](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Enable-Cross-sensor-Correlation-and-Integration)
     * [Support event data analysis from diverse set of sensors](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Support-event-data-analysis-from-a-diverse-set-of-sensors)
         * Support event data analysis from network-based sensors
         * Support event data analysis from endpoint-based sensors
