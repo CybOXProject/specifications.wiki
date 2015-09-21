@@ -17,8 +17,8 @@
             * Enable characterization of operating system-specific artifacts
                  * Enable characterization of operating system-specific executable binary formats
                  * Enable characterization of operating system-specific kernel artifacts
-    * Support capture of device/endpoint metadata
-        * Enable characterization of general device metadata
+        * Support capture of device/endpoint metadata
+            * Enable characterization of general device metadata
     * Support malicious cyber activity detection based on system state data
 * Support capture of cyber analysis results
     * Support capture of malware analysis results
