@@ -15,7 +15,7 @@
         * Support characterization of operating system state
             * Support characterization of operating system-specific artifacts
     * Support malicious cyber activity detection based on system state data
-* Support characterization of malware analysis results
+* Support capture of malware analysis results
     * Enable characterization of malware artifacts
         * Enable characterization of file-system based malware artifacts
         * Enable characterization of memory-based malware artifacts
