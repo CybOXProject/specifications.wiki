@@ -18,19 +18,22 @@
                  * Enable characterization of operating system-specific executable binary formats
                  * Enable characterization of operating system-specific kernel artifacts
     * Support malicious cyber activity detection based on system state data
-* Support capture of malware analysis results
-    * Enable characterization of malware artifacts
-        * Enable characterization of file-system based malware artifacts
-        * Enable characterization of memory-based malware artifacts
-        * Enable characterization of network-based malware artifacts
-* Support capture of digital forensics analysis results
-    * Support capture of network forensics analysis results
-        * Enable capture of network metadata
-    * Support capture of file system analysis results
-        * Enable capture of file metadata
-            * Enable capture of image file metadata
-        * Enable capture of file-system specific metadata
-    * Support capture of memory forensics analysis results
+* Support capture of cyber-related analysis results
+    * Support capture of malware analysis results
+        * Enable characterization of malware artifacts
+            * Enable characterization of file-system based malware artifacts
+            * Enable characterization of memory-based malware artifacts
+            * Enable characterization of network-based malware artifacts
+    * Support capture of digital forensics analysis results
+        * Support capture of network forensics analysis results
+           * Enable characterization of network metadata
+        * Support capture of file system analysis results
+            * Enable characterization of file metadata
+                * Enable characterization of image file metadata
+            * Enable characterization of file-system specific metadata
+        * Support capture of memory forensics analysis results
+    * Support capture of analysis-related metadata
+        * Enable characterization of analysis tool metadata
 
 
 *****************
