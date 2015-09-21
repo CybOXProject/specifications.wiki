@@ -14,20 +14,21 @@
         * Support characterization of mobile device endpoint state
         * Support characterization of operating system state
             * Support characterization of operating system-specific artifacts
-    * Support characterization of malware analysis results
-        * Support characterization of malware artifacts
-            * Support characterization of file-system based malware artifacts
-            * Support characterization of memory-based malware artifacts
-            * Support characterization of network-based malware artifacts
-    * Support capture of digital forensics analysis results
-        * Support capture of network forensics analysis results
-            * Support capture of network metadata
-        * Support capture of file system analysis results
-            * Support capture of file metadata
-                * Support capture of image file metadata
-            * Support capture of file-system specific metadata
-        * Support capture of memory forensics analysis results
     * Support malicious cyber activity detection based on system state data
+* Support characterization of malware analysis results
+    * Enable characterization of malware artifacts
+        * Enable characterization of file-system based malware artifacts
+        * Enable characterization of memory-based malware artifacts
+        * Enable characterization of network-based malware artifacts
+* Support capture of digital forensics analysis results
+    * Support capture of network forensics analysis results
+        * Enable capture of network metadata
+    * Support capture of file system analysis results
+        * Enable capture of file metadata
+            * Enable capture of image file metadata
+        * Enable capture of file-system specific metadata
+    * Support capture of memory forensics analysis results
+
 
 *****************
 
