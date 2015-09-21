@@ -30,7 +30,7 @@
         * Support capture of file system analysis results
             * Enable characterization of file metadata
                 * Enable characterization of image file metadata
-            * Enable characterization of file-system specific metadata
+            * Enable characterization of file-system metadata
         * Support capture of memory forensics analysis results
     * Support capture of analysis-related metadata
         * Enable characterization of analysis tool metadata
