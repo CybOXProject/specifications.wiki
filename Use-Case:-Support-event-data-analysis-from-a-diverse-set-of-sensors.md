@@ -1,7 +1,7 @@
 #### Abstraction Level: Medium
 
 #### Related Use Cases
-* [Enable characterization of sensor output](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Enable-Characterization-of-Sensor-Output)
+* [Support cross-sensor correlation and integration](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Support-cross-sensor-correlation-and-integration)
 
 #### Description
 
