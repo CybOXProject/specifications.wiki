@@ -1,7 +1,6 @@
 #### Abstraction Level: High
 
 #### Related Use Cases
-* [Support malicious cyber activity detection based on atomic cyber data](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Support-malicious-cyber-activity-detection-based-on-atomic-cyber-data)
 
 #### Description
 
