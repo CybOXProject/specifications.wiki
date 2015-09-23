@@ -2,7 +2,7 @@
 
 * [Support capture of “atomic” cyber data](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Support-Capture-of-%22Atomic%22-Cyber-Data)
     * Enable characterization of atomic network-related data
-    * [Support malicious cyber activity detection based on atomic cyber data](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Support-malicious-cyber-activity-detection-based-on-atomic-cyber-data)
+* [Support malicious cyber activity detection](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Support-malicious-cyber-activity-detection-based-on-atomic-cyber-data)
 * [Support cross-sensor correlation and integration](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Support-Cross-sensor-Correlation-and-Integration)
     * [Support event data analysis from diverse set of sensors](https://github.com/CybOXProject/specifications/wiki/Use-Case:-Support-event-data-analysis-from-a-diverse-set-of-sensors)
         * Support event data analysis from network-based sensors
@@ -18,7 +18,6 @@
                  * Enable characterization of operating system-specific kernel artifacts
         * Support capture of device/endpoint metadata
             * Enable characterization of general device metadata
-    * Support malicious cyber activity detection based on system state data
 * Support capture of cyber analysis results
     * Support capture of malware analysis results
         * Enable characterization of malware artifacts
