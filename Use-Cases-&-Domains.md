@@ -16,6 +16,8 @@
             * Enable characterization of operating system-specific artifacts
                  * Enable characterization of operating system-specific executable binary formats
                  * Enable characterization of operating system-specific kernel artifacts
+        * Enable characterization of SCADA device state
+            * Enable characterization of SCADA network traffic
         * Support capture of device/endpoint metadata
             * Enable characterization of general device metadata
 * Support capture of cyber analysis results
