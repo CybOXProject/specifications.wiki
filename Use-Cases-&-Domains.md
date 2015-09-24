@@ -51,6 +51,7 @@
    * File system forensics
    * Memory forensics
 * Adversary TTP Modeling  <== [Patrick Maroney, Suggested addition 150923]
+* CTI Operationalization <== [Patrick Maroney, Suggested addition 150923]
 
 ****
 
