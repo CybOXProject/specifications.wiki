@@ -42,7 +42,7 @@
 
 ### Applicable domains identified for CybOX include (but are not limited to):
 
-* Indicator sharing
+* Indicator sharing  <== [Patrick Maroney, Suggested change: CTI Sharing 150923]
 * Incident response
 * Incident Reporting (Compliance/Agency Reporting) <== [Patrick Maroney, Suggested addition 150923]
 * Malware analysis
