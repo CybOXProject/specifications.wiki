@@ -51,6 +51,7 @@
    * File system forensics
    * Memory forensics
 * Adversary TTP Modeling  <== [Patrick Maroney, Suggested addition 150923]
+
 ****
 
 ## To propose a new use case please:
