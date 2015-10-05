@@ -17,25 +17,3 @@ To help the broader community and ourselves assess the current state of CybOX, w
 * **Existing use**: Little to no known use in existing implementations.
 
 ### Spectrum
-
-<table>
-<thead>
-<tr>
-  <th>Low</th>
-  <th>Medium</th>
-  <th>High</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="background-color:red">4</td>
-  <td>5</td>
-  <td>6</td>
-</tr>
-<tr>
-  <td>7</td>
-  <td>8</td>
-  <td>9</td>
-</tr>
-</tbody>
-</table>
