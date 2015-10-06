@@ -10,6 +10,8 @@ It would probably be more sensible to have a separate Object for describing pure
 #### Semantic Completeness: Medium
 There are likely many more properties of a software system that could be captured, such as patch level, information about the system kernel, etc.
 
-#### Existing Use: Low
+#### Existing Use: Medium
+Most known use is primarily in MAEC for describing properties of a system on which malware is executing (and potentially querying/modifying), such as its Hostname. For instance, this is used in the Cuckoo sandbox MAEC output module:
+* https://github.com/MAECProject/cuckoo/blob/master/lib/maec/maec41.py
 
 
