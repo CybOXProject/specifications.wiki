@@ -1,10 +1,8 @@
-
-
 ### Maturity Spectrum Rationale
 
-#### Semantic Consensus
+#### Semantic Consensus: Medium
 
-#### Semantic Completeness
+#### Semantic Completeness: Medium
 
-#### Existing Use
+#### Existing Use: Medium
 
