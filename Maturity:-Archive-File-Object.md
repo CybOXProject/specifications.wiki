@@ -6,6 +6,8 @@ The Archive File Object is an extension of the File Object, so it inherits the s
 
 #### Semantic Completeness: Medium
 
+Given the abstract nature of the Archive File Object, there is the potential for it to include type-specific fields (e.g., for RAR archives).
+
 #### Existing Use: Low
 
 There is no known use of the Archive File Object.
