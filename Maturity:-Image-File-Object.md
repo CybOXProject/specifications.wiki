@@ -1,6 +1,6 @@
 ### Maturity Spectrum Rationale
 
-#### Semantic Consensus: Medium
+#### Semantic Consensus: Low
 The Image File Object is an extension of the File Object, so it inherits the same semantic issues, discussed [here](https://github.com/CybOXProject/specifications/wiki/Maturity:-File-Object).
 
 #### Semantic Completeness: Medium
