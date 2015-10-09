@@ -6,5 +6,7 @@ The biggest existing issue with the Address Object is that it attempts to abstra
 
 #### Semantic Completeness
 
+Depending on the targeted use by CybOX producers and consumers, certain address types could have additional fields or be broken into their constituent elements. For example, ATM addresses have switch identifier, MAC address, and selector components.
+
 #### Existing Use: High
 The Address Object is one of the most widely used CybOX Objects, due to the ubiquity of network addresses in the cyber domain.
