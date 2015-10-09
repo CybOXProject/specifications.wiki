@@ -1,10 +1,12 @@
-
-
 ### Maturity Spectrum Rationale
 
-#### Semantic Consensus
+#### Semantic Consensus: Low
 
-#### Semantic Completeness
+The Archive File Object is an extension of the File Object, so it inherits the same semantic issues, discussed [here](https://github.com/CybOXProject/specifications/wiki/Maturity:-File-Object).
 
-#### Existing Use
+#### Semantic Completeness: Medium
+
+#### Existing Use: Low
+
+There is no known use of the Archive File Object.
 
