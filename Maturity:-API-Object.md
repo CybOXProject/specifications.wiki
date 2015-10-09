@@ -8,7 +8,7 @@ There are two main issues relating to the semantics of the API Object:
 
 #### Semantic Completeness: Medium
 
-Depending on the intended scope of the API Object, there is the potential for additional fields.
+Depending on the intended scope of the API Object, there is the potential for it having additional fields.
 
 #### Existing Use: Low
 
