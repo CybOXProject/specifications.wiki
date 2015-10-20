@@ -1,10 +1,10 @@
-
-
 ### Maturity Spectrum Rationale
 
-#### Semantic Consensus
+#### Semantic Consensus: Low
 
-#### Semantic Completeness
+#### Semantic Completeness: Medium
 
-#### Existing Use
+#### Existing Use: Low
+
+There is no documented use of the Device Object.
 
