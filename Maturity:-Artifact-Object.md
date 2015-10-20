@@ -1,10 +1,12 @@
-
-
 ### Maturity Spectrum Rationale
 
-#### Semantic Consensus
+#### Semantic Consensus: High
 
-#### Semantic Completeness
+There are no documented semantic issues around the Artifact Object.
 
-#### Existing Use
+#### Semantic Completeness: Medium
+
+#### Existing Use: Medium
+
+There are a few known existing uses of the Artifact Object.
 
