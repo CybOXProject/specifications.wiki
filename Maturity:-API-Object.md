@@ -12,5 +12,5 @@ Depending on the intended scope of the API Object, there is the potential for it
 
 #### Existing Use: Low
 
-There is no known use of the API Object.
+There is no documented use of the API Object.
 
