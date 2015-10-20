@@ -1,10 +1,14 @@
-
-
 ### Maturity Spectrum Rationale
 
-#### Semantic Consensus
+#### Semantic Consensus: High
 
-#### Semantic Completeness
+There are no documented semantic issues around the ARP Cache Object.
 
-#### Existing Use
+#### Semantic Completeness: Medium
+
+There is some variation on how ARP caching is implemented on various systems (e.g., Windows vs. Unix), so there is the potential to have additional OS-specific ARP cache fields, as well as different types of ARP cache entries than currently captured in the ARPCacheEntryTypeEnum.
+
+#### Existing Use: Low
+
+There is no documented use of the ARP Cache Object.
 
