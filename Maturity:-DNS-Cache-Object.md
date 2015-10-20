@@ -1,10 +1,14 @@
-
-
 ### Maturity Spectrum Rationale
 
-#### Semantic Consensus
+#### Semantic Consensus: High
 
-#### Semantic Completeness
+There are no documented semantic issues around the DNS Cache Object.
 
-#### Existing Use
+#### Semantic Completeness: Medium
+
+There exists the potential for additional fields on the DNS Cache Object, such as those pertaining to operating system or application specific implementations of DNS caches.
+
+#### Existing Use: Low
+
+There is no documented use of the DNS Cache Object.
 
