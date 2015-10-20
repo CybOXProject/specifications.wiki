@@ -11,5 +11,5 @@ Depending on the agreed upon scope of the Account Object, there is the possibili
 
 #### Existing Use: Low
 
-No known direct use (only its subclasses, like the User Account Object, are known to be used).
+No documented direct use (only its subclasses, like the User Account Object, are known to be used).
 
